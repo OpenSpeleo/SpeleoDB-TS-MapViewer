@@ -8,9 +8,6 @@
   "description": "Shared SpeleoDB MapLibre viewer specifications and assets",
   "type": "module",
   "license": "AGPL-3.0-only",
-  "engines": {
-    "bun": "1.4.2"
-  },
   "files": [
     "src",
     "assets",
@@ -63,7 +60,6 @@
     "maplibre-gl": ">=6.14.0 <7.0.0",
     "@playwright/test": ">=1.63.0 <2.0.0"
   },
-  "packageManager": "bun@1.4.2",
   "trustedDependencies": [
     "esbuild"
   ],
